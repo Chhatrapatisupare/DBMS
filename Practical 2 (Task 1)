@@ -1,0 +1,10 @@
+CREATE TABLE books (
+  Book_ID INT PRIMARY KEY,
+  Title VARCHAR(100) NOT NULL,
+  Author VARCHAR(100) NOT NULL,
+  Price INT
+);
+INSERT INTO books (Book_ID, Title, Author, Price) VALUES (1, 'The Great Gatsby', 'F. Scott', 300);
+INSERT INTO books (Book_ID, Title, Author, Price) VALUES (2, 'To Kill a Mockingbird', 'Harper Lee', 350);
+SELECT * FROM books;
+
